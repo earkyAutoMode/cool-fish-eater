@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>炫酷贪吃鱼 - Cool Fish Eater</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- 引入 Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="score-board">
+                <div class="stat">SCORE: <span id="current-score">0</span></div>
+                <div class="stat">BEST: <span id="best-score">0</span></div>
+            </div>
+            <div id="start-screen" class="overlay">
+                <h1>COOL FISH EATER</h1>
+                <p>控制小鱼吞噬食物和更小的鱼，让自己变大！</p>
+                <button id="start-btn">开始游戏</button>
+            </div>
+            <div id="game-over-screen" class="overlay hidden">
+                <h1>GAME OVER</h1>
+                <p>最终得分: <span id="final-score">0</span></p>
+                <button id="restart-btn">重新开始</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
